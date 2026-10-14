@@ -1,85 +1,66 @@
-<h1 align="left">Bem-vindo, eu sou o Paulo Vitor! <img src="https://emojipedia-us.s3.amazonaws.com/source/noto-emoji-animations/344/waving-hand_dark-skin-tone_1f44b-1f3ff_1f3ff.gif" height="30px"> </h1>
+<h1 align="left">Paulo Vitor</h1>
 
-- 👨🏿‍💻 Desenvolvedor Web
-- 🎯 Formado em Análise e Desenvolvimento de Sistemas
-- ⚽ Talento do futebol não descoberto ⚡ 😂
+**Desenvolvedor Backend** · Python · TypeScript · Node.js
 
- <br>
- 
- ## 🛠 &nbsp;Tecnologias
- 
- <br>
+Trabalho com desenvolvimento de sistemas de integração e APIs REST em produção. Background em automação logística antes da transição para tech — trago isso para a forma como penso em fluxos de dados e regras de negócio.
 
-![JavaScript](https://img.shields.io/badge/-JavaScript-05122A?style=flat&logo=javascript)&nbsp;
-![TypeScript](https://img.shields.io/badge/-TypeScript-05122A?style=flat&logo=typescript)&nbsp;
-![Node.js](https://img.shields.io/badge/-Node.js-05122A?style=flat&logo=node.js)&nbsp;
-![HTML](https://img.shields.io/badge/-HTML-05122A?style=flat&logo=HTML5)&nbsp;
-![CSS](https://img.shields.io/badge/-CSS-05122A?style=flat&logo=CSS3&logoColor=1572B6)&nbsp;
-![React](https://img.shields.io/badge/-React-05122A?style=flat&logo=react)&nbsp;
-![Git](https://img.shields.io/badge/-Git-05122A?style=flat&logo=git)&nbsp;<br>
-![GitHub](https://img.shields.io/badge/-GitHub-05122A?style=flat&logo=github)&nbsp;
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-05122A?style=flat&logo=postgresql)&nbsp;
-![SQLite](https://img.shields.io/badge/-SQLite-05122A?style=flat&logo=sqlite)&nbsp;
+Atualmente aprofundando Clean Architecture, TDD e NestJS com foco em vagas sênior.
+
+<br>
+
+## 🛠 Stack
+
+**Backend**
+
 ![Python](https://img.shields.io/badge/-Python-05122A?style=flat&logo=python)&nbsp;
-![Django](https://img.shields.io/badge/-Django-05122A?style=flat&logo=django)&nbsp;
+![FastAPI](https://img.shields.io/badge/-FastAPI-05122A?style=flat&logo=fastapi)&nbsp;
+![Node.js](https://img.shields.io/badge/-Node.js-05122A?style=flat&logo=node.js)&nbsp;
+![TypeScript](https://img.shields.io/badge/-TypeScript-05122A?style=flat&logo=typescript)&nbsp;
+![JavaScript](https://img.shields.io/badge/-JavaScript-05122A?style=flat&logo=javascript)&nbsp;
+
+**Banco de dados**
+
+![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-05122A?style=flat&logo=postgresql)&nbsp;
+![TypeORM](https://img.shields.io/badge/-TypeORM-05122A?style=flat&logo=typeorm)&nbsp;
+![SQLModel](https://img.shields.io/badge/-SQLModel-05122A?style=flat&logo=python)&nbsp;
+
+**Infra & Ferramentas**
+
 ![Docker](https://img.shields.io/badge/-Docker-05122A?style=flat&logo=docker)&nbsp;
+![Git](https://img.shields.io/badge/-Git-05122A?style=flat&logo=git)&nbsp;
+![GitHub Actions](https://img.shields.io/badge/-GitHub_Actions-05122A?style=flat&logo=githubactions)&nbsp;
+
+**Frontend**
+
+![React](https://img.shields.io/badge/-React-05122A?style=flat&logo=react)&nbsp;
+![Next.js](https://img.shields.io/badge/-Next.js-05122A?style=flat&logo=next.js)&nbsp;
+
+<br>
+
+## 📚 Em estudo
+
+Roadmap atual de ~8 meses concentrado em:
+
+- **Clean Architecture** com Node.js (Rodrigo Manguinho)
+- **TDD** — ciclo red/green/refactor aplicado a APIs REST
+- **NestJS** + GraphQL + mensageria (RabbitMQ)
+- Observabilidade com Prometheus e Grafana
+
+<br>
+
+## 📊 GitHub Stats
 
 <p>
 <a href="https://github.com/pvitor7">
   <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=pvitor7&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=pvitor7&layout=compact&langs_count=8&theme=algolia"/>
- 
+  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=pvitor7&layout=compact&langs_count=6&theme=algolia"/>
 </a>
-
 </p>
-
-
-![GitHub Streak](https://streak-stats.demolab.com/?user=pvitor7&theme=algolia) 
-
-
-
- <br>
- 
- ## 👨🏿‍💻 &nbsp;Sobre mim
- 
- <br>
-
-Minha relação com a tecnologia começou na adolescência.
-
-Porém, antes da programação atuei nos ramos automotivo e logístico, e aplico seus princípios na minha atividade atual. Procuro escrever códigos organizados, para que sejam reutilizáveis e de fácil manutenção.
-
-Tenho facilidade em me comunicar, gosto de trabalhar em equipe e especialmente em ambientes com pessoas de diferentes culturas.
-
-
- <br>
- 
-## 📱   Redes Sociais
- <br>
-
-<p align="left" style="background:blue">
- 
-<a href="https://www.linkedin.com/in/paulovtobias/" target="_blank">
-  <img align="center" height="30px" src="https://img.shields.io/badge/-Paulo_Vitor-05122A?style=flat&logo=linkedin&logoColor=white" alt="linkedin"/>
-</a>
-                
-<a href="https://www.instagram.com/pv7.92/" target="_blank">
- <img align="center" height="30px" src="https://img.shields.io/badge/-pv7.92-05122A?style=flat&logo=instagram&logoColor=white" alt="instagram"/>
-</a>
 
 <br>
 
+## 📱 Contato
 
-<!--
-**pvitor7/pvitor7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<a href="https://www.linkedin.com/in/paulovtobias/" target="_blank">
+  <img align="center" height="30px" src="https://img.shields.io/badge/-Paulo_Vitor_Tobias-05122A?style=flat&logo=linkedin&logoColor=white" alt="linkedin"/>
+</a>
