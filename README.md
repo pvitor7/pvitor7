@@ -2,7 +2,7 @@
 
 **Desenvolvedor back-end** · Python (principal) · Node.js/TypeScript
 
-Desenvolvo APIs REST e integrações entre sistemas, principalmente com Python e FastAPI, PostgreSQL e testes com Pytest. Antes da tecnologia, trabalhei como mecânico automotivo e como auxiliar de estoque em galpões logísticos, experiência que ainda pesa na forma como penso processos e regras de negócio.
+Desenvolvo APIs REST e integrações entre sistemas, principalmente com Python e FastAPI, PostgreSQL e testes com Pytest.
 
 ## Stack
 
